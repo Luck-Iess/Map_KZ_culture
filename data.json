@@ -1,23 +1,26 @@
 [
   {
-    "name": "Мавзолей Ходжи Ахмеда Ясави",
-    "lat": 43.2976,
-    "lng": 68.2729,
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Mausoleum_of_Khoja_Ahmed_Yasawi_2009.jpg/320px-Mausoleum_of_Khoja_Ahmed_Yasawi_2009.jpg",
-    "description": "Памятник архитектуры XIV века в Туркестане, включён в список Всемирного наследия ЮНЕСКО."
+    "name": "Национальный музей Республики Казахстан",
+    "lat": 51.0907,
+    "lng": 71.4056,
+    "image": "images/museum.png",
+    "shortDescription": "Крупнейший музей в Центральной Азии.",
+    "fullDescription": "Национальный музей Республики Казахстан — современный музей в Астане, содержащий богатую экспозицию по истории, культуре и природе Казахстана, археологические находки и временные выставки."
   },
   {
     "name": "Байтерек",
     "lat": 51.128,
     "lng": 71.4304,
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Bayterek_Tower%2C_Astana%2C_Kazakhstan.jpg/320px-Bayterek_Tower%2C_Astana%2C_Kazakhstan.jpg",
-    "description": "Монумент и смотровая башня в центре Астаны, символ столицы Казахстана."
+    "image": "images/baiterek.jpg",
+    "shortDescription": "Символ Астаны и независимости Казахстана.",
+    "fullDescription": "Байтерек — монумент в центре столицы, построенный в 1997 году. Конструкция символизирует древний миф о Древе жизни и является популярной туристической точкой с смотровой площадкой."
   },
   {
     "name": "Чарынский каньон",
-    "lat": 43.3564,
-    "lng": 79.0692,
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Charyn_Canyon.jpg/320px-Charyn_Canyon.jpg",
-    "description": "Живописный каньон на реке Чарын, известный своими красными скалами."
+    "lat": 43.3565,
+    "lng": 79.072,
+    "image": "images/charyn.jpg",
+    "shortDescription": "Уникальное природное образование.",
+    "fullDescription": "Чарынский каньон — глубокий каньон на реке Чарын, известный своими цветными скальными образованиями и живописными тропами для прогулок. Расположен в Алматинской области."
   }
 ]
