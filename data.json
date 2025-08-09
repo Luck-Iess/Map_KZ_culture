@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Мавзолей Ходжи Ахмеда Ясави",
+    "lat": 43.2976,
+    "lng": 68.2729,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Mausoleum_of_Khoja_Ahmed_Yasawi_2009.jpg/320px-Mausoleum_of_Khoja_Ahmed_Yasawi_2009.jpg",
+    "description": "Памятник архитектуры XIV века в Туркестане, включён в список Всемирного наследия ЮНЕСКО."
+  },
+  {
+    "name": "Байтерек",
+    "lat": 51.128,
+    "lng": 71.4304,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Bayterek_Tower%2C_Astana%2C_Kazakhstan.jpg/320px-Bayterek_Tower%2C_Astana%2C_Kazakhstan.jpg",
+    "description": "Монумент и смотровая башня в центре Астаны, символ столицы Казахстана."
+  },
+  {
+    "name": "Чарынский каньон",
+    "lat": 43.3564,
+    "lng": 79.0692,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Charyn_Canyon.jpg/320px-Charyn_Canyon.jpg",
+    "description": "Живописный каньон на реке Чарын, известный своими красными скалами."
+  }
+]
